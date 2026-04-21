@@ -1,0 +1,7 @@
+
+Total number of alignments analysed in results/ERR10025089_1_bismark_bt2_pe.bam:	246434
+Total number duplicated alignments removed:	86 (0.03%)
+Duplicated alignments were found at:	86 different position(s)
+
+Total count of deduplicated leftover sequences: 246348 (99.97% of total)
+
